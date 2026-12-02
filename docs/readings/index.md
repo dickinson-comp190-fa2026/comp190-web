@@ -20,4 +20,9 @@ Readings for other classes are as follows:
 
 * **R12:** Buolamwini, J. (2023). _Unmasking AI: My mission to protect what is human in a world of machines_. Random House. Chapter 11. [pdf](https://dickinson0.sharepoint.com/:b:/s/COMP190fall2026/IQDLcF2lLnKtQ6-HU4qBQI9RAW_rHweGc4Ff9i7mGQharLg?e=UkeIlf)
 
-* **R14:** Ng, A. (2026, August 14). "The AI Engineering Skills Map". Opening letter in _The Batch_, (366). [html](https://www.deeplearning.ai/the-batch/issue-366), [Dickinson internal copy](https://dickinson0.sharepoint.com/:b:/s/COMP190fall2026/IQDv92Ie50QRRJChFfsrLFdCASu6ao2qUjWAUbbaHggAX4A?e=8rRV4f). Opening letter only.
+* **R14:** 
+  * ~~Ng, A. (2026, August 14). "The AI Engineering Skills Map". Opening letter in _The Batch_, (366). [html](https://www.deeplearning.ai/the-batch/issue-366), [Dickinson internal copy](https://dickinson0.sharepoint.com/:b:/s/COMP190fall2026/IQDv92Ie50QRRJChFfsrLFdCASu6ao2qUjWAUbbaHggAX4A?e=8rRV4f). Opening letter only.~~
+  * [Luis von Ahn's Priestley award talk](https://www.youtube.com/watch?v=61KWwKRwY70&t=800s). Mar 22, 2022.
+    * watch main talk only, not the Q&A. Starts at 8:20, ends around 1:00:00. 
+    * Transcript available at the above YouTube link. 
+    * Make handwritten notes as usual and bring them to the discussion: Our main theme will be the notion of computing for social good. 

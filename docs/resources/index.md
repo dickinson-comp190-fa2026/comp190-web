@@ -1,5 +1,13 @@
 # Detailed schedule and resources
 
+## Class 13
+
+* HW12 quiz
+* review of merge conflicts: [12-S-MergeConflicts.pptx](../materials/12-S-MergeConflicts.pptx)
+* overview of navigating code: [13-S-NavigatingCode.pptx](../materials/13-S-NavigatingCode.pptx)
+* demo HW13 quiz solutions using [dates.md](./class13/dates.md), [UselessExample.java](./class13/UselessExample.java)
+
+
 ## Class 12
 
 * Quiz
